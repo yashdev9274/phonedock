@@ -1,0 +1,10 @@
+[workspace]
+resolver = "2"
+members = ["crates/dock-core", "crates/dockctl", "src-tauri"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+
+[workspace.dependencies]
+dock-core = { path = "crates/dock-core" }

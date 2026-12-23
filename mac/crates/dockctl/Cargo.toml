@@ -1,0 +1,7 @@
+[package]
+name = "dockctl"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+dock-core.workspace = true
