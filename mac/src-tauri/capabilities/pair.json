@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "pair",
+  "description": "The pairing window may only listen for status changes",
+  "windows": ["pair"],
+  "permissions": ["core:event:allow-listen", "core:event:allow-unlisten"]
+}

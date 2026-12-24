@@ -1,0 +1,27 @@
+{
+  "key": "AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8=",
+  "macHello": "{\"v\":1,\"id\":\"00112233aabbccdd\",\"nonce\":\"AQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQE=\"}",
+  "phoneHello": "{\"v\":1,\"id\":\"ddccbbaa33221100\",\"nonce\":\"AgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgI=\"}",
+  "frames": [
+    {
+      "direction": "mac-to-phone",
+      "plaintext": "{\"type\":\"ready\",\"name\":\"yash’s MacBook Air\"}",
+      "sealed": "gIv7lJjrgBpDfUS1R5m0+fE6l8Ia8C+Po9U/9xB5MOPVXQH/2VfjbsgFANgjTTHHZG2WkLymcg0Va+4kHY8="
+    },
+    {
+      "direction": "phone-to-mac",
+      "plaintext": "{\"type\":\"ready\",\"name\":\"Pixel 7\"}",
+      "sealed": "MmN2dGvEy8e/+xcAoFbtR+4Oy/iHkdFl9r0QsgICnG7OjD/36AeTPvrF2ZTbfcLQlQ=="
+    },
+    {
+      "direction": "phone-to-mac",
+      "plaintext": "{\"type\":\"open\",\"requestId\":1,\"id\":\"com.mitchellh.ghostty\"}",
+      "sealed": "x3sL8StpCqCDLYlet4k2+hlnmbPXdlWoXtOCZk7+vCFb8e0jSvaAk9oTKME6rFrUyxuiKqPr9078aCM/P3wRnNrcOJJzt8h14jM="
+    },
+    {
+      "direction": "mac-to-phone",
+      "plaintext": "{\"type\":\"result\",\"requestId\":1,\"ok\":true,\"error\":null}",
+      "sealed": "+nBkWIsooVQj/zubR41prKOR7el3oFZOT1MtjW9l1KWc4XvW8DcET93EjLTf5Lc3ldXYMSGAcLZMXmNQlh8k4g5pTvfuaA=="
+    }
+  ]
+}

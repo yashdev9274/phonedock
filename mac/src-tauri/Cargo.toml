@@ -7,4 +7,9 @@ edition.workspace = true
 tauri-build = { version = "2", features = [] }
 
 [dependencies]
+dock-core.workspace = true
+objc2 = "0.6"
+qrcode = { version = "0.15", default-features = false, features = ["svg"] }
 tauri = { version = "2", features = ["tray-icon"] }
+tauri-plugin-autostart = "2"
+tauri-plugin-single-instance = "2"
