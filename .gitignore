@@ -12,6 +12,7 @@ mac/src-tauri/gen/
 mobile/android/
 mobile/ios/
 mobile/modules/*/android/build/
+dist/
 *.apk
 *.aab
 *.dmg

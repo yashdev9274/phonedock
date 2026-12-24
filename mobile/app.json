@@ -2,7 +2,7 @@
   "expo": {
     "name": "Phone Dock",
     "slug": "phone-dock",
-    "version": "1.0.0",
+    "version": "0.1.0",
     "orientation": "default",
     "icon": "./assets/images/icon.png",
     "scheme": "phonedock",
@@ -15,7 +15,8 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "predictiveBackGestureEnabled": false,
-      "package": "com.phonedock.app"
+      "package": "com.phonedock.app",
+      "versionCode": 1
     },
     "plugins": [
       "expo-router",
