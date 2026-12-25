@@ -50,7 +50,19 @@
       "reactCompiler": true
     },
     "platforms": [
+      "ios",
       "android"
-    ]
+    ],
+    "ios": {
+      "bundleIdentifier": "com.phonedock.app",
+      "buildNumber": "1",
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSLocalNetworkUsageDescription": "Phone Dock lets your paired Mac connect to it on this Wi-Fi network.",
+        "NSBonjourServices": [
+          "_phonedock._tcp"
+        ]
+      }
+    }
   }
 }

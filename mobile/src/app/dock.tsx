@@ -24,9 +24,10 @@ export default function Dock() {
   const message = notice ?? (!mac ? 'Pair your Mac to use the dock' : !connected ? 'Looking for your Mac…' : null);
 
   useEffect(() => {
+    if (!AutoDock) return;
     const hidden = AutoDock.addListener('onHide', () => router.replace('/'));
     const back = BackHandler.addEventListener('hardwareBackPress', () => {
-      void AutoDock.hide();
+      void AutoDock?.hide();
       return true;
     });
     return () => {

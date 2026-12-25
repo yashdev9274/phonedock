@@ -195,6 +195,11 @@ export function useMacLink() {
       }),
       MacLink.addListener('onMessage', ({ text }) => receive(JSON.parse(text))),
       MacLink.addListener('onDisconnected', disconnected),
+      MacLink.addListener('onBlocked', () =>
+        useMac.setState({
+          notice: 'Allow Local Network for Phone Dock in iPhone Settings, so your Mac can connect.',
+        }),
+      ),
       PhoneState.addEventListener('change', (state) => {
         if (state === 'active') void listen();
         else if (state === 'background') void stopListening();

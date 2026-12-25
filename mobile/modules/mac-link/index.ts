@@ -4,6 +4,8 @@ type MacLinkEvents = {
   onConnected: (event: { name: string }) => void;
   onMessage: (event: { text: string }) => void;
   onDisconnected: () => void;
+  /** iPhone only: the app is not allowed to use the local network. */
+  onBlocked: () => void;
 };
 
 declare class MacLinkModule extends NativeModule<MacLinkEvents> {

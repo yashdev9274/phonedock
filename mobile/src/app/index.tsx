@@ -45,6 +45,7 @@ export default function Index() {
           </Text>
           <Text style={styles.text}>{connected ? 'Connected' : 'Looking for your Mac…'}</Text>
         </View>
+        <Button quiet label="Dock" accessibilityLabel="Show the dock" onPress={() => router.push('/dock')} />
         <Button quiet label="Settings" onPress={() => router.push('/settings')} />
       </View>
       <TextInput

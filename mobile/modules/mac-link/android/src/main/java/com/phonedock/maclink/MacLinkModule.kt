@@ -24,7 +24,7 @@ class MacLinkModule : Module() {
   override fun definition() = ModuleDefinition {
     Name("MacLink")
 
-    Events("onConnected", "onMessage", "onDisconnected")
+    Events("onConnected", "onMessage", "onDisconnected", "onBlocked")
 
     Constant("deviceName") {
       Settings.Global.getString(context.contentResolver, Settings.Global.DEVICE_NAME) ?: Build.MODEL

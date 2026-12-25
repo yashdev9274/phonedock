@@ -1,4 +1,4 @@
-import { NativeModule, requireNativeModule } from 'expo';
+import { NativeModule, requireOptionalNativeModule } from 'expo';
 
 export type AutoDockStatus = {
   running: boolean;
@@ -17,4 +17,5 @@ declare class AutoDockModule extends NativeModule<{ onHide: () => void }> {
   requestIgnoreBatteryLimits(): Promise<void>;
 }
 
-export default requireNativeModule<AutoDockModule>('AutoDock');
+/** Null on iPhone, where an app cannot open itself from the background. */
+export default requireOptionalNativeModule<AutoDockModule>('AutoDock');

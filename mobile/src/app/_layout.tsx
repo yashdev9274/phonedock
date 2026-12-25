@@ -1,11 +1,13 @@
 import { Stack } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
 
+import { useSidewaysDock } from '@/components/useSidewaysDock';
 import { useMacLink } from '@/store/mac';
 import { colors } from '@/theme';
 
 export default function RootLayout() {
   useMacLink();
+  useSidewaysDock();
   return (
     <>
       <StatusBar style="light" />
@@ -15,14 +17,20 @@ export default function RootLayout() {
         <Stack.Screen name="settings" />
         <Stack.Screen
           name="dock"
-          options={{
+          options={({ route }) => ({
             animation: 'none',
-            orientation: 'landscape',
+            orientation: isTurned(route.params) ? 'default' : 'landscape',
             statusBarHidden: true,
             navigationBarHidden: true,
-          }}
+            autoHideHomeIndicator: true,
+          })}
         />
       </Stack>
     </>
   );
+}
+
+/** A dock opened by turning the phone must be free to turn back. */
+function isTurned(params: object | undefined) {
+  return params !== undefined && 'turned' in params;
 }
