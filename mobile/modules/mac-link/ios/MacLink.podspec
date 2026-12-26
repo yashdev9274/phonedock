@@ -4,7 +4,7 @@ Pod::Spec.new do |s|
   s.summary        = 'Waits for the paired Mac to connect'
   s.author         = 'yashdev9274'
   s.homepage       = 'https://github.com/yashdev9274/phonedock'
-  s.license        = 'UNLICENSED'
+  s.license        = { :type => 'MIT with Commons Clause', :file => '../../../../LICENSE' }
   s.platforms      = { :ios => '16.4' }
   s.swift_version  = '5.9'
   s.source         = { git: 'https://github.com/yashdev9274/phonedock.git' }

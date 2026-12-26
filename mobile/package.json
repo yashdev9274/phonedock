@@ -43,5 +43,6 @@
     "test": "node --test 'src/**/*.test.ts'",
     "ios": "expo run:ios"
   },
-  "private": true
+  "private": true,
+  "license": "SEE LICENSE IN ../LICENSE"
 }

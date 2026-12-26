@@ -17,11 +17,17 @@ const sans = localFont({
   variable: '--font-funnel-sans',
 });
 
+const TITLE = 'Phone Dock: turn your phone into a dock for your Mac';
+const DESCRIPTION =
+  'Turn your Android phone sideways and get eight big keys for the apps on your Mac. Tap one and it opens.';
+
 export const metadata: Metadata = {
-  title: 'Phone Dock: turn your phone into a dock for your Mac',
-  description:
-    'Turn your Android phone sideways and get eight big keys for the apps on your Mac. Tap one and it opens.',
-  openGraph: { title: 'Phone Dock', description: 'Turn your phone. Get a dock for your Mac.' },
+  metadataBase: new URL('https://phone-dock.vercel.app'),
+  title: TITLE,
+  description: DESCRIPTION,
+  alternates: { canonical: '/' },
+  openGraph: { type: 'website', url: '/', siteName: 'Phone Dock', title: TITLE, description: DESCRIPTION },
+  twitter: { card: 'summary_large_image', title: TITLE, description: DESCRIPTION },
 };
 
 export const viewport: Viewport = { themeColor: '#111316' };

@@ -1,1 +1,1 @@
-{ "name": "dock-helper", "private": true, "scripts": { "tauri": "tauri" }, "devDependencies": { "@tauri-apps/cli": "^2.13.1" } }
+{ "name":"dock-helper","private":true,"license":"SEE LICENSE IN ../LICENSE","scripts":{"tauri":"tauri"},"devDependencies":{"@tauri-apps/cli":"^2.13.1"} }

@@ -52,3 +52,19 @@ mobile/scripts/build-android.sh debug
 `scripts/release.sh` builds both files into `dist/`. It needs the Android signing key in
 `~/.phonedock`, which is not in this repository. **Keep a backup of that folder.** Without it, nobody
 who installed the app can update it.
+
+## License
+
+Phone Dock is source-available under the [MIT License with the Commons Clause](LICENSE).
+
+- **You can** clone it, run or host it yourself, change it, and share your version for free. Keep the
+  `LICENSE` file with any copy.
+- **You cannot** sell it, or sell a product or paid service whose value comes mostly from it, without
+  permission.
+- **To sell it,** ask the author first: [@yashdev9274](https://github.com/yashdev9274).
+
+This is a summary. The `LICENSE` file is what counts.
+
+Some files belong to others and are not covered. The app icons in `website/public/icons` and the Apple and
+Android logos are trademarks of their owners, and are there only to show which apps Phone Dock works with.
+The Funnel fonts in `website/src/fonts` and `website/src/og` use the SIL Open Font License.
