@@ -1,3 +1,4 @@
+import { Analytics } from '@vercel/analytics/next';
 import type { Metadata, Viewport } from 'next';
 import localFont from 'next/font/local';
 import type { ReactNode } from 'react';
@@ -31,7 +32,10 @@ export default function RootLayout({ children }: { children: ReactNode }) {
       <head>
         <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
       </head>
-      <body className="bg-desk font-sans text-lg leading-[1.55] text-ink">{children}</body>
+      <body className="bg-desk font-sans text-lg leading-[1.55] text-ink">
+        {children}
+        <Analytics />
+      </body>
     </html>
   );
 }
